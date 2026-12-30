@@ -199,3 +199,23 @@ Open `http://localhost:5173` in your browser. Vite automatically proxies `/api` 
 - Receipt OCR scanning to auto-fill Add Expense fields from a photo
 - CSV / PDF monthly financial report export
 - Multi-currency support and savings goal buckets
+
+## 🤖 AI Development Experience - Built with Code0
+
+This project was built with **Code0 (code0.ai)** as my AI pair-programmer. I used it for scaffolding, debugging, and refactoring - while I made all product decisions, architecture choices, and final reviews.
+
+### 3-5 Specific Tasks Where I Used Code0:
+
+1.  **Project Scaffolding:** Generated the initial MERN folder structure - Express server, Mongoose models (Expense, Budget), and Vite + React + Tailwind frontend setup.
+2.  **AI Insight Engine:** Used Code0 to design the deterministic insight logic - category share, month-over-month delta, daily burn rate, projected month-end spend, and 0-100 Financial Health Score.
+3.  **Dashboard UI & Charts:** Generated reusable components - Stat Cards, Category Pie Chart, Monthly Bar Chart, and Budget Progress Banner with loading skeletons and empty states.
+4.  **Debugging Deployment:** Used Code0 to fix Render deployment errors - Root Directory case issue (`Client` vs `client`), CORS, and `VITE_API_BASE_URL` environment variable setup.
+5.  **README & Documentation:** Used Code0 to structure this README, API table, interview talking points, and known limitations documentation.
+
+**What I learned:** AI speeds up boilerplate and debugging, but I had to verify every API, test every flow manually, and fix environment issues myself.
+
+## 📸 Screenshots
+
+Live Demo: https://ai-smart-money-manager-frontend.onrender.com
+
+![Dashboard](https://via.placeholder.com/800x400?text=Dashboard+Screenshot)
