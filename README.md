@@ -218,4 +218,4 @@ This project was built with **Code0 (code0.ai)** as my AI pair-programmer. I use
 
 Live Demo: https://ai-smart-money-manager-frontend.onrender.com
 
-![Dashboard](./dashboard.png)
+
